@@ -3,12 +3,12 @@
     "numberPlate": "***",
     "userName": "***",
     "todayAccount": 0,
-    "account": 378,
-    "allAccount": 1128,
+    "account": 382,
+    "allAccount": 1132,
     "usedAccount": 750,
     "ranking": 45,
     "finished_date": "2026-12-03",
-    "record_date": "2026-12-06",
+    "record_date": "2026-12-07",
     "history_record": {
         "2026-07-08": 4,
         "2026-07-09": {
@@ -696,6 +696,14 @@
             "time": "02:40:55",
             "account": 378,
             "allAccount": 1128,
+            "usedAccount": 750,
+            "total_delta": 4
+        },
+        "2026-12-07": {
+            "score": 0,
+            "time": "02:36:06",
+            "account": 382,
+            "allAccount": 1132,
             "usedAccount": 750,
             "total_delta": 4
         }
