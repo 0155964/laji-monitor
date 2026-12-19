@@ -2,12 +2,12 @@
     "groupName": "***",
     "numberPlate": "***",
     "userName": "***",
-    "todayAccount": 0,
-    "account": 430,
-    "allAccount": 1180,
+    "todayAccount": 4,
+    "account": 434,
+    "allAccount": 1184,
     "usedAccount": 750,
     "ranking": 42,
-    "finished_date": "2026-12-03",
+    "finished_date": "2026-12-19",
     "record_date": "2026-12-19",
     "history_record": {
         "2026-07-08": 4,
@@ -796,12 +796,12 @@
             "total_delta": 4
         },
         "2026-12-19": {
-            "score": 0,
-            "time": "00:06:39",
-            "account": 430,
-            "allAccount": 1180,
+            "score": 4,
+            "time": "23:24:18",
+            "account": 434,
+            "allAccount": 1184,
             "usedAccount": 750,
-            "total_delta": 4
+            "total_delta": 8
         }
     }
 }
